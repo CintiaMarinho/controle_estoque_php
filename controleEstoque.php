@@ -4,8 +4,6 @@
  * Demonstra o uso de:
  * - Estruturas de repetição: foreach, for e while
  * - Funções com retorno e sem retorno (void)
- *
- * Autor: (seu nome aqui)
  */
 
 // ------------------------------------------------------------------
